@@ -1,16 +1,16 @@
-## Hi there 👋
+👋 Hi, I'm Andrii Tsiurupa
+Full-Stack Developer based in Lugano, Switzerland 🇨🇭
 
-<!--
-**AndriiTs1/AndriiTs1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 What I build:
+- Avtomatic.AI — AI document processing for Swiss SMEs
+- SchoolQuest — gamified education platform for kids
+- LiberoVita — real estate platform for Russian-speaking buyers in Ticino
+- Alpine Bridge Finance — crypto/fiat exchange platform
 
-Here are some ideas to get you started:
+🛠️ Tech Stack:
+TypeScript · Next.js · NestJS · PostgreSQL · Prisma
+Supabase · Ollama · Claude AI · Docker · Vercel
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📍 Lugano, Switzerland
+🔗 avtomatic-ai.vercel.app
+💼 linkedin.com/in/andrii-tsiurupa-ch
